@@ -1,0 +1,15 @@
+.build/
+.swiftpm/
+dist/
+Moments/
+.DS_Store
+.desk-todo-local.json
+reports/weekly/*.json
+reports/weekly/*.md
+reports/weekly/.codex-weekly-prompt.txt
+reports/weekly/.agent-prompt.txt
+__pycache__/
+*.pyc
+xcuserdata/
+*.xcuserstate
+
